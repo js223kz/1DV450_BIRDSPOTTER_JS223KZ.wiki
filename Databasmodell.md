@@ -1,0 +1,1 @@
+![Databasmodell](https://drive.google.com/a/student.lnu.se/file/d/0Bwo7ZJERQOUMT1lnaFVCUjNJT2M/view?usp=sharing)
